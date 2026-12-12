@@ -1,0 +1,10 @@
+env/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.github/modernize/
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+*.onnx
+*.pt
