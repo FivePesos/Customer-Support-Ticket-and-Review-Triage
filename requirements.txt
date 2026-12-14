@@ -1,0 +1,22 @@
+# Web & Server
+fastapi[standard]
+gunicorn
+pydantic-settings
+python-dotenv
+
+# Database (MySQL 8 Async + Alembic Sync)
+sqlalchemy[asyncio]
+alembic
+asyncmy
+pymysql
+cryptography
+
+# Inference (Lightweight CPU Runtime - no full PyTorch needed in prod)
+onnxruntime
+tokenizers
+numpy
+
+# Testing
+pytest
+pytest-asyncio
+httpx
